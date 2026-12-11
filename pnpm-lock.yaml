@@ -560,8 +560,8 @@ importers:
         specifier: ^0.6.0
         version: 0.6.0
       ai:
-        specifier: ^6.0.345
-        version: 6.0.345(zod@4.4.3)
+        specifier: ^6.0.346
+        version: 6.0.346(zod@4.4.3)
       drizzle-orm:
         specifier: 'catalog:'
         version: 0.45.4(@libsql/client@0.18.0)(@opentelemetry/api@1.9.1)(@prisma/client@5.22.0)(@types/pg@8.20.0)(better-sqlite3@12.10.0)(kysely@0.28.17)(pg@8.20.0)
@@ -729,8 +729,8 @@ packages:
   '@adobe/css-tools@4.4.4':
     resolution: {integrity: sha512-Elp+iwUx5rN5+Y8xLt5/GRoG20WGoDCQ/1Fb+1LiGtvwbDavuSk0jhD/eZdckHAuzcDzccnkv+rEjyWfRx18gg==}
 
-  '@ai-sdk/gateway@3.0.250':
-    resolution: {integrity: sha512-WDH6yfYOQ4vT70UKhu9Y9W0kZ45TycQO8PcjrbjTma1L07SBjm4opfDhOVFmMCdknNz36OH76ZD7QIPJnwfSKQ==}
+  '@ai-sdk/gateway@3.0.251':
+    resolution: {integrity: sha512-L5ffahDmCYzZ3+zVQm9BeBvn3nlHIy9H+4tQKGeKNTrjwG8YIXhsuLN4WN/YgKsr4ba8EawyURuwJJMmGMOuiw==}
     engines: {node: '>=18'}
     peerDependencies:
       zod: ^3.25.76 || ^4.1.8
@@ -3627,8 +3627,8 @@ packages:
     engines: {node: '>=0.4.0'}
     hasBin: true
 
-  ai@6.0.345:
-    resolution: {integrity: sha512-SfkdlqNZo4rpp1HEH2et7NrZ5naJqUgWkc7+9NJ0UsQRy/1S8WgeP77NUyT8vfAgw81RyvfMQy5TMmd+fmQbRA==}
+  ai@6.0.346:
+    resolution: {integrity: sha512-JuJViWfK3l86DWnunweLf15d1TI6luvsNcZXmRWhnm5Xs09ADMIMan+m+6aS3lfAd18xqoGhJm69P9VXH31y/Q==}
     engines: {node: '>=18'}
     peerDependencies:
       zod: ^3.25.76 || ^4.1.8
@@ -6886,7 +6886,7 @@ snapshots:
 
   '@adobe/css-tools@4.4.4': {}
 
-  '@ai-sdk/gateway@3.0.250(zod@4.4.3)':
+  '@ai-sdk/gateway@3.0.251(zod@4.4.3)':
     dependencies:
       '@ai-sdk/provider': 3.0.19
       '@ai-sdk/provider-utils': 4.0.69(zod@4.4.3)
@@ -9432,9 +9432,9 @@ snapshots:
 
   acorn@8.16.0: {}
 
-  ai@6.0.345(zod@4.4.3):
+  ai@6.0.346(zod@4.4.3):
     dependencies:
-      '@ai-sdk/gateway': 3.0.250(zod@4.4.3)
+      '@ai-sdk/gateway': 3.0.251(zod@4.4.3)
       '@ai-sdk/provider': 3.0.19
       '@ai-sdk/provider-utils': 4.0.69(zod@4.4.3)
       '@opentelemetry/api': 1.9.1
