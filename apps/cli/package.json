@@ -39,7 +39,7 @@
     "dotenv": "^17.4.2",
     "eslint": "catalog:",
     "prettier": "catalog:",
-    "tsdown": "^0.23.9",
+    "tsdown": "^0.23.10",
     "typescript": "catalog:",
     "vitest": "^4.1.12"
   },
