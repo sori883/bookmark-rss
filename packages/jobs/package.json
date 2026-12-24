@@ -19,7 +19,7 @@
   "dependencies": {
     "@acme/db": "workspace:*",
     "@mozilla/readability": "^0.6.0",
-    "ai": "^7.1.18",
+    "ai": "^7.1.20",
     "drizzle-orm": "catalog:",
     "fast-xml-parser": "^5.12.1",
     "linkedom": "^0.18.15",
