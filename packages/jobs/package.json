@@ -21,7 +21,7 @@
     "@mozilla/readability": "^0.6.0",
     "ai": "^7.1.20",
     "drizzle-orm": "catalog:",
-    "fast-xml-parser": "^5.12.1",
+    "fast-xml-parser": "^5.12.2",
     "linkedom": "^0.18.15",
     "turndown": "^7.2.5",
     "zod": "catalog:"
