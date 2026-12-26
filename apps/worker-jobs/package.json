@@ -28,7 +28,7 @@
     "@acme/eslint-config": "workspace:^",
     "@acme/prettier-config": "workspace:*",
     "@acme/tsconfig": "workspace:*",
-    "@cloudflare/vite-plugin": "^1.72.4",
+    "@cloudflare/vite-plugin": "^2.2.3",
     "@types/node": "catalog:",
     "eslint": "catalog:",
     "prettier": "catalog:",
