@@ -34,7 +34,7 @@
     "prettier": "catalog:",
     "typescript": "catalog:",
     "vite": "^8.4.6",
-    "wrangler": "^4.176.0"
+    "wrangler": "^4.177.0"
   },
   "prettier": "@acme/prettier-config"
 }

@@ -60,7 +60,7 @@
     "typescript": "catalog:",
     "vite": "^8.4.6",
     "vitest": "^4.1.12",
-    "wrangler": "^4.176.0"
+    "wrangler": "^4.177.0"
   },
   "pnpm": {
     "onlyBuiltDependencies": [
